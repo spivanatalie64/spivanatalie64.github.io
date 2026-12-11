@@ -89,7 +89,7 @@ Let's do the receipts, because the modesty act was never my style:
 - **YAcFS** — a filesystem. I helped design a filesystem because the existing ones were eating people's data. ZFS is trapped behind licensing, btrfs is still dangerous, and ext4 is from the 90s. So we wrote the filesystem that should have existed all along.
 - **72+ global mirror nodes** for ISO distribution — infrastructure that spans the planet.
 - **Cloudflare backend optimization** — edge, DNS, Workers, DDoS mitigation, the works.
-- **FlatFree** — a community Flatpak distribution.
+- [**FlatFree**](https://flatfree.acreetionos.org) — a community Flatpak distribution.
 - **trans-tracker-101** — and a site that maps my own community's needs onto the same infrastructure skills.
 - **The politics deep-dive** — 84KB of the most honest political writing on the internet, from a libertarian trans woman who likes men and thinks God is a cosmic asshole. Nobody else could have written it. That's the point.
 - **A full DeMolay rack** — Master Councilor, Representative DeMolay, Meritorious Service, Blue Honor Key, Chevalier, Life Member — earned as "the boy everyone thought I was."
